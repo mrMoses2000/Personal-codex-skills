@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "install_scope": "user",
+  "default_install_directory": "~/.agents/skills",
+  "skills": [
+    "architecture-planner",
+    "backend-flow-tracer",
+    "docx-pipeline-inspector",
+    "elite-ui-reference-mode",
+    "llm-verifier-best-of-n",
+    "repo-scout",
+    "senior-backend-architect-mode",
+    "tender-procurement-notion"
+  ],
+  "excluded_categories": [
+    "codex-system-skills",
+    "plugin-cache",
+    "vendor-distributed-skills",
+    "runtime-placeholders"
+  ]
+}

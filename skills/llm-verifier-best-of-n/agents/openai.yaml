@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Verifier: Best of N"
+  short_description: "Rank candidate answers with an LLM verifier"
+  default_prompt: "Use $llm-verifier-best-of-n to generate or compare candidate solutions and select the strongest one."
